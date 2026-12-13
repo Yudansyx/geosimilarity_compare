@@ -1,5 +1,4 @@
 from qgis.core import (
-    QgsProcessing,
     QgsProcessingAlgorithm,
     QgsProcessingException,
     QgsProcessingParameterFeatureSink,
@@ -11,6 +10,7 @@ from qgis.core import (
 from qgis.PyQt.QtCore import QVariant
 
 from ..core.analysis import AnalysisError, local_heterogeneity
+from ..core.qgis_compat import FIELD_NUMERIC, NUMBER_INTEGER, SOURCE_VECTOR_POINT, SOURCE_VECTOR_POLYGON
 from ..core.qgis_data import output_feature, output_fields, read_records
 from ..core.reporting import heterogeneity_report, write_csv
 
@@ -47,9 +47,9 @@ class HeterogeneityScanAlgorithm(QgsProcessingAlgorithm):
 </body></html>"""
 
     def initAlgorithm(self, config=None):
-        self.addParameter(QgsProcessingParameterFeatureSource(self.INPUT, "Input point or polygon features", [QgsProcessing.TypeVectorPoint, QgsProcessing.TypeVectorPolygon]))
-        self.addParameter(QgsProcessingParameterField(self.TARGET, "Numeric target field", parentLayerParameterName=self.INPUT, type=QgsProcessingParameterField.Numeric))
-        self.addParameter(QgsProcessingParameterNumber(self.K, "Nearest neighbours (k)", type=QgsProcessingParameterNumber.Integer, defaultValue=5, minValue=1, maxValue=999))
+        self.addParameter(QgsProcessingParameterFeatureSource(self.INPUT, "Input point or polygon features", [SOURCE_VECTOR_POINT, SOURCE_VECTOR_POLYGON]))
+        self.addParameter(QgsProcessingParameterField(self.TARGET, "Numeric target field", parentLayerParameterName=self.INPUT, type=FIELD_NUMERIC))
+        self.addParameter(QgsProcessingParameterNumber(self.K, "Nearest neighbours (k)", type=NUMBER_INTEGER, defaultValue=5, minValue=1, maxValue=999))
         self.addParameter(QgsProcessingParameterFeatureSink(self.OUTPUT, "Heterogeneity result"))
         self.addParameter(QgsProcessingParameterFileDestination(self.REPORT, "HTML report (optional)", fileFilter="HTML files (*.html)", optional=True))
         self.addParameter(QgsProcessingParameterFileDestination(self.CSV, "Detailed results CSV (optional)", fileFilter="CSV files (*.csv)", optional=True))

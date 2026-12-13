@@ -1,5 +1,4 @@
 from qgis.core import (
-    QgsProcessing,
     QgsProcessingAlgorithm,
     QgsProcessingException,
     QgsProcessingOutputNumber,
@@ -13,6 +12,7 @@ from qgis.core import (
 from qgis.PyQt.QtCore import QVariant
 
 from ..core.analysis import AnalysisError, compare_predictions
+from ..core.qgis_compat import FIELD_NUMERIC, NUMBER_INTEGER, SOURCE_VECTOR_POINT, SOURCE_VECTOR_POLYGON
 from ..core.qgis_data import output_feature, output_fields, read_records
 from ..core.reporting import comparison_report, write_csv
 
@@ -55,12 +55,12 @@ class ComparePredictionsAlgorithm(QgsProcessingAlgorithm):
 </body></html>"""
 
     def initAlgorithm(self, config=None):
-        self.addParameter(QgsProcessingParameterFeatureSource(self.INPUT, "Observed point or polygon features", [QgsProcessing.TypeVectorPoint, QgsProcessing.TypeVectorPolygon]))
-        self.addParameter(QgsProcessingParameterField(self.TARGET, "Observed target field", parentLayerParameterName=self.INPUT, type=QgsProcessingParameterField.Numeric))
-        self.addParameter(QgsProcessingParameterField(self.ENVIRONMENT, "Environmental predictor fields", parentLayerParameterName=self.INPUT, type=QgsProcessingParameterField.Numeric, allowMultiple=True))
-        self.addParameter(QgsProcessingParameterNumber(self.K, "Neighbours for each prediction (k)", type=QgsProcessingParameterNumber.Integer, defaultValue=5, minValue=1, maxValue=999))
+        self.addParameter(QgsProcessingParameterFeatureSource(self.INPUT, "Observed point or polygon features", [SOURCE_VECTOR_POINT, SOURCE_VECTOR_POLYGON]))
+        self.addParameter(QgsProcessingParameterField(self.TARGET, "Observed target field", parentLayerParameterName=self.INPUT, type=FIELD_NUMERIC))
+        self.addParameter(QgsProcessingParameterField(self.ENVIRONMENT, "Environmental predictor fields", parentLayerParameterName=self.INPUT, type=FIELD_NUMERIC, allowMultiple=True))
+        self.addParameter(QgsProcessingParameterNumber(self.K, "Neighbours for each prediction (k)", type=NUMBER_INTEGER, defaultValue=5, minValue=1, maxValue=999))
         self.addParameter(QgsProcessingParameterEnum(self.STANDARDIZE, "Environmental standardization", options=["Z-score", "Min-max"], defaultValue=0))
-        self.addParameter(QgsProcessingParameterNumber(self.HETEROGENEITY_K, "Neighbours for heterogeneity scan", type=QgsProcessingParameterNumber.Integer, defaultValue=5, minValue=1, maxValue=999))
+        self.addParameter(QgsProcessingParameterNumber(self.HETEROGENEITY_K, "Neighbours for heterogeneity scan", type=NUMBER_INTEGER, defaultValue=5, minValue=1, maxValue=999))
         self.addParameter(QgsProcessingParameterFeatureSink(self.OUTPUT, "Prediction comparison"))
         self.addParameter(QgsProcessingParameterFileDestination(self.REPORT, "HTML report (optional)", fileFilter="HTML files (*.html)", optional=True))
         self.addParameter(QgsProcessingParameterFileDestination(self.CSV, "Detailed results CSV (optional)", fileFilter="CSV files (*.csv)", optional=True))

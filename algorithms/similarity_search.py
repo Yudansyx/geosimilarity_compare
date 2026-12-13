@@ -1,5 +1,4 @@
 from qgis.core import (
-    QgsProcessing,
     QgsProcessingAlgorithm,
     QgsProcessingException,
     QgsProcessingParameterBoolean,
@@ -13,6 +12,7 @@ from qgis.core import (
 from qgis.PyQt.QtCore import QVariant
 
 from ..core.analysis import AnalysisError, similarity_to_reference
+from ..core.qgis_compat import FIELD_NUMERIC, NUMBER_INTEGER, SOURCE_VECTOR
 from ..core.qgis_data import output_feature, output_fields, read_records
 from ..core.reporting import search_report, write_csv
 
@@ -53,12 +53,12 @@ class SimilaritySearchAlgorithm(QgsProcessingAlgorithm):
 </body></html>"""
 
     def initAlgorithm(self, config=None):
-        self.addParameter(QgsProcessingParameterFeatureSource(self.INPUT, "Candidate features", [QgsProcessing.TypeVector]))
-        self.addParameter(QgsProcessingParameterFeatureSource(self.REFERENCE, "Reference features", [QgsProcessing.TypeVector]))
+        self.addParameter(QgsProcessingParameterFeatureSource(self.INPUT, "Candidate features", [SOURCE_VECTOR]))
+        self.addParameter(QgsProcessingParameterFeatureSource(self.REFERENCE, "Reference features", [SOURCE_VECTOR]))
         self.addParameter(QgsProcessingParameterBoolean(self.SELECTED, "Use selected reference features only", defaultValue=True))
-        self.addParameter(QgsProcessingParameterField(self.FIELDS, "Environmental fields (same names in both layers)", parentLayerParameterName=self.INPUT, type=QgsProcessingParameterField.Numeric, allowMultiple=True))
+        self.addParameter(QgsProcessingParameterField(self.FIELDS, "Environmental fields (same names in both layers)", parentLayerParameterName=self.INPUT, type=FIELD_NUMERIC, allowMultiple=True))
         self.addParameter(QgsProcessingParameterEnum(self.STANDARDIZE, "Standardization", options=["Z-score", "Min-max"], defaultValue=0))
-        self.addParameter(QgsProcessingParameterNumber(self.TOP_N, "Keep only top N candidates (0 = all)", type=QgsProcessingParameterNumber.Integer, defaultValue=0, minValue=0, maxValue=1000000))
+        self.addParameter(QgsProcessingParameterNumber(self.TOP_N, "Keep only top N candidates (0 = all)", type=NUMBER_INTEGER, defaultValue=0, minValue=0, maxValue=1000000))
         self.addParameter(QgsProcessingParameterFeatureSink(self.OUTPUT, "Similarity ranking"))
         self.addParameter(QgsProcessingParameterFileDestination(self.REPORT, "HTML report (optional)", fileFilter="HTML files (*.html)", optional=True))
         self.addParameter(QgsProcessingParameterFileDestination(self.CSV, "Ranking CSV (optional)", fileFilter="CSV files (*.csv)", optional=True))
