@@ -1,0 +1,732 @@
+{
+  "type": "FeatureCollection",
+  "name": "geolaws_demo",
+  "crs": {
+    "type": "name",
+    "properties": {
+      "name": "urn:ogc:def:crs:EPSG::3857"
+    }
+  },
+  "features": [
+    {
+      "type": "Feature",
+      "id": 1,
+      "properties": {
+        "station": "S01",
+        "elev_m": 130.043,
+        "rain_mm": 638.756,
+        "green_ndvi": 0.3297,
+        "soil_om": 1.915,
+        "habitat": 80.341,
+        "landuse": "grass"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          500000,
+          3200000
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": 2,
+      "properties": {
+        "station": "S02",
+        "elev_m": 157.994,
+        "rain_mm": 620.979,
+        "green_ndvi": 0.3829,
+        "soil_om": 1.945,
+        "habitat": 88.346,
+        "landuse": "cropland"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          501200,
+          3200060
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": 3,
+      "properties": {
+        "station": "S03",
+        "elev_m": 177.456,
+        "rain_mm": 600.259,
+        "green_ndvi": 0.4333,
+        "soil_om": 1.964,
+        "habitat": 93.304,
+        "landuse": "forest"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          502400,
+          3200120
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": 4,
+      "properties": {
+        "station": "S04",
+        "elev_m": 191.183,
+        "rain_mm": 580.053,
+        "green_ndvi": 0.48,
+        "soil_om": 2.019,
+        "habitat": 95.208,
+        "landuse": "grass"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          503600,
+          3200180
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": 5,
+      "properties": {
+        "station": "S05",
+        "elev_m": 205.405,
+        "rain_mm": 563.665,
+        "green_ndvi": 0.5227,
+        "soil_om": 2.14,
+        "habitat": 95.866,
+        "landuse": "cropland"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          504800,
+          3200240
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": 6,
+      "properties": {
+        "station": "S06",
+        "elev_m": 226.054,
+        "rain_mm": 553.275,
+        "green_ndvi": 0.5619,
+        "soil_om": 2.326,
+        "habitat": 97.859,
+        "landuse": "forest"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          506000,
+          3200300
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": 7,
+      "properties": {
+        "station": "S07",
+        "elev_m": 120.162,
+        "rain_mm": 641.293,
+        "green_ndvi": 0.3464,
+        "soil_om": 2.048,
+        "habitat": 80.676,
+        "landuse": "grass"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          500090,
+          3201200
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": 8,
+      "properties": {
+        "station": "S08",
+        "elev_m": 154.632,
+        "rain_mm": 642.239,
+        "green_ndvi": 0.3815,
+        "soil_om": 2.256,
+        "habitat": 90.338,
+        "landuse": "cropland"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          501290,
+          3201260
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": 9,
+      "properties": {
+        "station": "S09",
+        "elev_m": 188.111,
+        "rain_mm": 645.178,
+        "green_ndvi": 0.4169,
+        "soil_om": 2.41,
+        "habitat": 97.919,
+        "landuse": "forest"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          502490,
+          3201320
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": 10,
+      "properties": {
+        "station": "S10",
+        "elev_m": 214.851,
+        "rain_mm": 646.591,
+        "green_ndvi": 0.4541,
+        "soil_om": 2.493,
+        "habitat": 101.898,
+        "landuse": "grass"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          503690,
+          3201380
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": 11,
+      "properties": {
+        "station": "S11",
+        "elev_m": 233.189,
+        "rain_mm": 643.405,
+        "green_ndvi": 0.4942,
+        "soil_om": 2.523,
+        "habitat": 102.902,
+        "landuse": "cropland"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          504890,
+          3201440
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": 12,
+      "properties": {
+        "station": "S12",
+        "elev_m": 246.559,
+        "rain_mm": 633.905,
+        "green_ndvi": 0.5381,
+        "soil_om": 2.542,
+        "habitat": 103.328,
+        "landuse": "forest"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          506090,
+          3201500
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": 13,
+      "properties": {
+        "station": "S13",
+        "elev_m": 126.41,
+        "rain_mm": 710.24,
+        "green_ndvi": 0.3339,
+        "soil_om": 2.098,
+        "habitat": 83.59,
+        "landuse": "grass"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          500180,
+          3202400
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": 14,
+      "properties": {
+        "station": "S14",
+        "elev_m": 148.292,
+        "rain_mm": 690.374,
+        "green_ndvi": 0.3852,
+        "soil_om": 2.22,
+        "habitat": 109.219,
+        "landuse": "cropland"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          501380,
+          3202460
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": 15,
+      "properties": {
+        "station": "S15",
+        "elev_m": 178.488,
+        "rain_mm": 669.514,
+        "green_ndvi": 0.439,
+        "soil_om": 2.409,
+        "habitat": 98.536,
+        "landuse": "forest"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          502580,
+          3202520
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": 16,
+      "properties": {
+        "station": "S16",
+        "elev_m": 213.241,
+        "rain_mm": 651.156,
+        "green_ndvi": 0.4939,
+        "soil_om": 2.63,
+        "habitat": 104.293,
+        "landuse": "grass"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          503780,
+          3202580
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": 17,
+      "properties": {
+        "station": "S17",
+        "elev_m": 246.028,
+        "rain_mm": 638.061,
+        "green_ndvi": 0.5484,
+        "soil_om": 2.838,
+        "habitat": 108.261,
+        "landuse": "cropland"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          504980,
+          3202640
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": 18,
+      "properties": {
+        "station": "S18",
+        "elev_m": 271.519,
+        "rain_mm": 631.438,
+        "green_ndvi": 0.6008,
+        "soil_om": 2.99,
+        "habitat": 111.335,
+        "landuse": "forest"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          506180,
+          3202700
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": 19,
+      "properties": {
+        "station": "S19",
+        "elev_m": 153.81,
+        "rain_mm": 722.584,
+        "green_ndvi": 0.3982,
+        "soil_om": 2.571,
+        "habitat": 92.615,
+        "landuse": "grass"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          500270,
+          3203600
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": 20,
+      "properties": {
+        "station": "S20",
+        "elev_m": 166.969,
+        "rain_mm": 725.097,
+        "green_ndvi": 0.4437,
+        "soil_om": 2.601,
+        "habitat": 99.224,
+        "landuse": "cropland"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          501470,
+          3203660
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": 21,
+      "properties": {
+        "station": "S21",
+        "elev_m": 182.574,
+        "rain_mm": 727.582,
+        "green_ndvi": 0.4854,
+        "soil_om": 2.62,
+        "habitat": 104.168,
+        "landuse": "forest"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          502670,
+          3203720
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": 22,
+      "properties": {
+        "station": "S22",
+        "elev_m": 205.716,
+        "rain_mm": 726.651,
+        "green_ndvi": 0.5236,
+        "soil_om": 2.677,
+        "habitat": 107.537,
+        "landuse": "grass"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          503870,
+          3203780
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": 23,
+      "properties": {
+        "station": "S23",
+        "elev_m": 236.916,
+        "rain_mm": 719.923,
+        "green_ndvi": 0.5596,
+        "soil_om": 2.801,
+        "habitat": 110.303,
+        "landuse": "cropland"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          505070,
+          3203840
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": 24,
+      "properties": {
+        "station": "S24",
+        "elev_m": 271.806,
+        "rain_mm": 706.729,
+        "green_ndvi": 0.5946,
+        "soil_om": 2.991,
+        "habitat": 113.75,
+        "landuse": "forest"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          506270,
+          3203900
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": 25,
+      "properties": {
+        "station": "S25",
+        "elev_m": 168.781,
+        "rain_mm": 780.306,
+        "green_ndvi": 0.3784,
+        "soil_om": 2.713,
+        "habitat": 96.378,
+        "landuse": "grass"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          500360,
+          3204800
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": 26,
+      "properties": {
+        "station": "S26",
+        "elev_m": 193.003,
+        "rain_mm": 759.433,
+        "green_ndvi": 0.4163,
+        "soil_om": 2.919,
+        "habitat": 104.152,
+        "landuse": "cropland"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          501560,
+          3204860
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": 27,
+      "properties": {
+        "station": "S27",
+        "elev_m": 209.338,
+        "rain_mm": 739.612,
+        "green_ndvi": 0.4575,
+        "soil_om": 3.07,
+        "habitat": 109.103,
+        "landuse": "forest"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          502760,
+          3204920
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": 28,
+      "properties": {
+        "station": "S28",
+        "elev_m": 222.434,
+        "rain_mm": 724.035,
+        "green_ndvi": 0.5025,
+        "soil_om": 3.15,
+        "habitat": 111.164,
+        "landuse": "grass"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          503960,
+          3204980
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": 29,
+      "properties": {
+        "station": "S29",
+        "elev_m": 238.907,
+        "rain_mm": 714.641,
+        "green_ndvi": 0.5514,
+        "soil_om": 3.178,
+        "habitat": 130.087,
+        "landuse": "cropland"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          505160,
+          3205040
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": 30,
+      "properties": {
+        "station": "S30",
+        "elev_m": 263.322,
+        "rain_mm": 711.547,
+        "green_ndvi": 0.6036,
+        "soil_om": 3.198,
+        "habitat": 114.414,
+        "landuse": "forest"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          506360,
+          3205100
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": 31,
+      "properties": {
+        "station": "S31",
+        "elev_m": 160.427,
+        "rain_mm": 805.011,
+        "green_ndvi": 0.4059,
+        "soil_om": 2.756,
+        "habitat": 97.632,
+        "landuse": "grass"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          500450,
+          3206000
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": 32,
+      "properties": {
+        "station": "S32",
+        "elev_m": 195.306,
+        "rain_mm": 807.946,
+        "green_ndvi": 0.4608,
+        "soil_om": 2.882,
+        "habitat": 107.79,
+        "landuse": "cropland"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          501650,
+          3206060
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": 33,
+      "properties": {
+        "station": "S33",
+        "elev_m": 226.36,
+        "rain_mm": 808.833,
+        "green_ndvi": 0.5148,
+        "soil_om": 3.073,
+        "habitat": 115.995,
+        "landuse": "forest"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          502850,
+          3206120
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": 34,
+      "properties": {
+        "station": "S34",
+        "elev_m": 249.31,
+        "rain_mm": 804.754,
+        "green_ndvi": 0.5665,
+        "soil_om": 3.295,
+        "habitat": 120.702,
+        "landuse": "grass"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          504050,
+          3206180
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": 35,
+      "properties": {
+        "station": "S35",
+        "elev_m": 264.793,
+        "rain_mm": 794.26,
+        "green_ndvi": 0.6148,
+        "soil_om": 3.501,
+        "habitat": 122.416,
+        "landuse": "cropland"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          505250,
+          3206240
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": 36,
+      "properties": {
+        "station": "S36",
+        "elev_m": 277.975,
+        "rain_mm": 777.789,
+        "green_ndvi": 0.6591,
+        "soil_om": 3.65,
+        "habitat": 123.309,
+        "landuse": "forest"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          506450,
+          3206300
+        ]
+      }
+    }
+  ]
+}
