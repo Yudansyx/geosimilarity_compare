@@ -25,4 +25,4 @@ class GeoSimilarityProvider(QgsProcessingProvider):
         return QIcon(str(Path(__file__).parent / "icon.png"))
 
     def versionInfo(self):
-        return "1.0.0"
+        return "1.0.1"
